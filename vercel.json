@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "env": {
+    "MAIN_SITE_URL": "https://gov.crmp-mobile.online"
+  },
+  "routes": [
+    { "src": "/callback", "dest": "/api/callback" },
+    { "src": "/(.*)", "dest": "/api/callback" }
+  ]
+}
